@@ -6,8 +6,8 @@ I work mainly in C with FreeRTOS and the STM32 HAL, design PCBs in KiCad, and us
 
 ## Projects
 
-- [stm32-wireless-imaging-system](https://github.com/mjorg526/stm32-wireless-imaging-system): custom STM32L452 board running FreeRTOS with a camera, CAN GPS, USB command line and Wi-Fi image transfer
-- [8051-computer-system](https://github.com/mjorg526/8051-computer-system): 8051 computer on a 4-layer board I designed, with a C monitor program
-- [radar-proximity-lamp](https://github.com/mjorg526/radar-proximity-lamp): Raspberry Pi Pico lamp that sweeps a distance sensor and shows a radar view on an OLED
+- [stm32-wireless-imaging-system](https://github.com/marshalljorgensen/stm32-wireless-imaging-system): custom STM32L452 board running FreeRTOS with a camera, CAN GPS, USB command line and Wi-Fi image transfer
+- [8051-computer-system](https://github.com/marshalljorgensen/8051-computer-system): 8051 computer on a 4-layer board I designed, with a C monitor program
+- [radar-proximity-lamp](https://github.com/marshalljorgensen/radar-proximity-lamp): Raspberry Pi Pico lamp that sweeps a distance sensor and shows a radar view on an OLED
 
 Contact: Marshall.Jorgensen@outlook.com, [LinkedIn](https://www.linkedin.com/in/marshalljorgensen)
